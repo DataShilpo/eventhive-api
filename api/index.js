@@ -2,7 +2,7 @@
 // Vercel serverless entry: delegates to the compiled Express app in dist/.
 // Keeps runtime files minimal by reusing dist output, which Vercel includes
 // via the `includeFiles` config in vercel.json.
-import app from '../../dist/app.js';
+import app from '../../src/app.js';
 import { runMigrations } from '../../dist/db/migrate.js';
 
 export default async function handler(req, res) {
