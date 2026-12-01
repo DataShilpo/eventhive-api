@@ -1,0 +1,42 @@
+{
+  "name": "eventhive-api",
+  "version": "1.0.0",
+  "description": "EventHive - Event & Ticket Booking Platform API (Assignment 2)",
+  "main": "dist/server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "migrate": "node dist/db/migrate-cli.js",
+    "test": "node tests/integration.test.mjs"
+  },
+  "keywords": [
+    "event",
+    "ticket-booking",
+    "express5",
+    "typescript",
+    "postgresql"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.3.0",
+    "@types/pg": "^8.15.6",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  }
+}
